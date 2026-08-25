@@ -1,0 +1,8 @@
+{
+	"uuid": "genshin-pull-counters@franz491",
+	"name": "Genshin Impact pull Counters",
+	"description": "Two wheel-style 00-90 counters with independent +1, -1 and reset controls.",
+	"version": "1.1.0",
+	"max-instances": "1",
+	"prevent-decorations": true
+}

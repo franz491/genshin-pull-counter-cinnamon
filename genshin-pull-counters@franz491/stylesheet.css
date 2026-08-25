@@ -1,0 +1,43 @@
+.plus_button_d {
+	background-image: url("pngs/plusd.png");
+	background-size: cover;
+}
+.plus_button_d:active {
+	background-image: url("pngs/plusdc.png");
+}
+.minus_button_d {
+	background-image: url("pngs/minusd.png");
+	background-size: cover;
+}
+.minus_button_d:active {
+	background-image: url("pngs/minusdc.png");
+}
+.reset_button_d {
+	background-image: url("pngs/resetd.png");
+	background-size: cover;
+}
+.reset_button_d:active {
+	background-image: url("pngs/resetdc.png");
+}
+
+.plus_button_k {
+	background-image: url("pngs/plusk.png");
+	background-size: cover;
+}
+.plus_button_k:active {
+	background-image: url("pngs/pluskc.png");
+}
+.minus_button_k {
+	background-image: url("pngs/minusk.png");
+	background-size: cover;
+}
+.minus_button_k:active {
+	background-image: url("pngs/minuskc.png");
+}
+.reset_button_k {
+	background-image: url("pngs/resetk.png");
+	background-size: cover;
+}
+.reset_button_k:active {
+	background-image: url("pngs/resetkc.png");
+}
